@@ -1,0 +1,6 @@
+{
+  "name": "Vastraline",
+  "description": "Mobile-first admin panel for Vastraline clothing and shirt store across website and marketplaces with INR, GST, inventory matrix, returns, COD remittance, and RBAC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
